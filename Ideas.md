@@ -4,6 +4,6 @@
 
 ### Patient Request System 
 
-### Medication based calendar 
+### Medication-based calendar 
 
-### Medication reminder with smart watch
+### Medication reminder with smartwatch
